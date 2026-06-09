@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\model\\inventorydbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\model\\inventorydbcontext .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\model\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\model\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\viewmodels\\productstocklistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\viewmodels\\productstocklistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\viewmodels\\stocktransactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\viewmodels\\stocktransactionvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\inventory.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\inventory.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\viewmodels\\clientproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\viewmodels\\clientproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|z:\\practice_projects\\inventoryproject\\inventory.core\\inventory.core\\repository\\interface\\istocktransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A95FFC-FF2A-476C-943B-63D065DF1BC0}|Inventory.Core\\Inventory.Core.csproj|solutionrelative:inventory.core\\repository\\interface\\istocktransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StockTransaction.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\StockTransaction.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\Model\\StockTransaction.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\StockTransaction.cs",
+              "RelativeToolTip": "Inventory.Core\\Model\\StockTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:39:48.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryDBContext .cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\InventoryDBContext .cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\Model\\InventoryDBContext .cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\InventoryDBContext .cs",
+              "RelativeToolTip": "Inventory.Core\\Model\\InventoryDBContext .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:35:51.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\Model\\Product.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Model\\Product.cs",
+              "RelativeToolTip": "Inventory.Core\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:34:09.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductStockListVM.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\ProductStockListVM.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\ViewModels\\ProductStockListVM.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\ProductStockListVM.cs",
+              "RelativeToolTip": "Inventory.Core\\ViewModels\\ProductStockListVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:32:14.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StockTransactionVM.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\StockTransactionVM.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\ViewModels\\StockTransactionVM.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\StockTransactionVM.cs",
+              "RelativeToolTip": "Inventory.Core\\ViewModels\\StockTransactionVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:32:12.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientProductVM.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\ClientProductVM.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\ViewModels\\ClientProductVM.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\ViewModels\\ClientProductVM.cs",
+              "RelativeToolTip": "Inventory.Core\\ViewModels\\ClientProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:32:11.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\Class1.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Class1.cs",
+              "RelativeToolTip": "Inventory.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:12:45.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IStockTransactionRepository.cs",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Repository\\Interface\\IStockTransactionRepository.cs",
+              "RelativeDocumentMoniker": "Inventory.Core\\Repository\\Interface\\IStockTransactionRepository.cs",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Repository\\Interface\\IStockTransactionRepository.cs",
+              "RelativeToolTip": "Inventory.Core\\Repository\\Interface\\IStockTransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T17:21:53.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Inventory.Core.csproj",
+              "DocumentMoniker": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Inventory.Core.csproj",
+              "RelativeDocumentMoniker": "Inventory.Core\\Inventory.Core.csproj",
+              "ToolTip": "Z:\\Practice_Projects\\InventoryProject\\Inventory.Core\\Inventory.Core\\Inventory.Core.csproj",
+              "RelativeToolTip": "Inventory.Core\\Inventory.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-09T17:16:49.125Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
